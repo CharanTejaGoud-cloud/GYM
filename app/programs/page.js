@@ -7,9 +7,33 @@ import ProgramCard from '@/components/ProgramCard';
 import { programs } from '@/lib/data';
 
 export const metadata = {
-  title: 'Programs',
+  title: 'Fitness Programs & Personal Training',
   description:
-    'Explore Charan Fitness programs: Strength Training, Weight Loss, Muscle Building, Cardio, Personal Training, and Functional Fitness. Find the right plan for your goals.',
+    'Explore Charan Fitness programs including strength training, weight loss, muscle building, cardio training, personal training, and functional fitness in Bengaluru.',
+  alternates: {
+    canonical: '/programs',
+  },
+  openGraph: {
+    title: 'Fitness Programs & Personal Training | Charan Fitness',
+    description:
+      'Find the right Charan Fitness program for your goal — strength training, weight loss, muscle building, cardio, personal training, and functional fitness.',
+    url: '/programs',
+    images: [
+      {
+        url: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&h=630&q=80',
+        width: 1200,
+        height: 630,
+        alt: 'High-intensity fitness training session at Charan Fitness',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Fitness Programs & Personal Training | Charan Fitness',
+    description:
+      'Strength training, weight loss, personal training, and more at Charan Fitness.',
+    images: ['https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&h=630&q=80'],
+  },
 };
 
 export default function ProgramsPage() {

@@ -5,9 +5,33 @@ import GalleryGrid from '@/components/GalleryGrid';
 import { galleryImages } from '@/lib/data';
 
 export const metadata = {
-  title: 'Gallery',
+  title: 'Gym Gallery & Training Facility Photos',
   description:
-    'Take a look inside Charan Fitness — our premium gym floor, equipment, and training atmosphere in Bengaluru.',
+    'Explore the Charan Fitness gym gallery. See our premium training facility, strength equipment, workout spaces, and fitness atmosphere in Bengaluru.',
+  alternates: {
+    canonical: '/gallery',
+  },
+  openGraph: {
+    title: 'Gym Gallery & Training Facility Photos | Charan Fitness',
+    description:
+      'Take a look inside Charan Fitness — premium gym equipment, training spaces, and a motivating fitness environment.',
+    url: '/gallery',
+    images: [
+      {
+        url: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&h=630&q=80',
+        width: 1200,
+        height: 630,
+        alt: 'Charan Fitness gym floor and training equipment',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Gym Gallery & Training Facility Photos | Charan Fitness',
+    description:
+      'See inside the Charan Fitness gym and training facility in Bengaluru.',
+    images: ['https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&h=630&q=80'],
+  },
 };
 
 const extraImages = [

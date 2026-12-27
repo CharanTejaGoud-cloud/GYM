@@ -7,9 +7,33 @@ import PricingCard from '@/components/PricingCard';
 import { pricingPlans, brand } from '@/lib/data';
 
 export const metadata = {
-  title: 'Membership',
+  title: 'Gym Membership Plans',
   description:
-    'Choose your Charan Fitness membership plan. Simple, transparent pricing with plans starting at ₹999/month. No hidden fees.',
+    'Compare Charan Fitness gym membership plans. Choose from Basic, Pro, and Premium plans with transparent pricing and fitness coaching benefits in Bengaluru.',
+  alternates: {
+    canonical: '/membership',
+  },
+  openGraph: {
+    title: 'Gym Membership Plans | Charan Fitness',
+    description:
+      'Simple, transparent Charan Fitness membership plans designed for strength, weight loss, and fitness transformation.',
+    url: '/membership',
+    images: [
+      {
+        url: 'https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1200&h=630&q=80',
+        width: 1200,
+        height: 630,
+        alt: 'Athlete training at Charan Fitness gym',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Gym Membership Plans | Charan Fitness',
+    description:
+      'Choose a Charan Fitness membership plan built for your fitness goals.',
+    images: ['https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1200&h=630&q=80'],
+  },
 };
 
 const benefits = [

@@ -7,9 +7,33 @@ import TrainerCard from '@/components/TrainerCard';
 import { trainers } from '@/lib/data';
 
 export const metadata = {
-  title: 'Trainers',
+  title: 'Expert Gym Trainers & Personal Coaches',
   description:
-    'Meet the expert trainers at Charan Fitness. Certified coaches specialising in strength, weight loss, muscle building, and personal training.',
+    'Meet the certified trainers at Charan Fitness. Our personal coaches specialise in strength training, weight loss, muscle building, and functional fitness.',
+  alternates: {
+    canonical: '/trainers',
+  },
+  openGraph: {
+    title: 'Expert Gym Trainers & Personal Coaches | Charan Fitness',
+    description:
+      'Get coached by certified Charan Fitness trainers for strength, weight loss, and personal training results.',
+    url: '/trainers',
+    images: [
+      {
+        url: 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&h=630&q=80',
+        width: 1200,
+        height: 630,
+        alt: 'Personal trainer coaching a client at Charan Fitness',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Expert Gym Trainers & Personal Coaches | Charan Fitness',
+    description:
+      'Meet the certified personal trainers and coaches at Charan Fitness.',
+    images: ['https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&h=630&q=80'],
+  },
 };
 
 export default function TrainersPage() {

@@ -7,9 +7,33 @@ import FadeIn from '@/components/FadeIn';
 import { brand } from '@/lib/data';
 
 export const metadata = {
-  title: 'About Us',
+  title: 'About Our Gym & Fitness Philosophy',
   description:
-    'Learn about Charan Fitness — our philosophy, our facility, and why we are the premium gym built for real transformation in Bengaluru.',
+    'Learn about Charan Fitness in Bengaluru — our training philosophy, premium gym facilities, expert coaches, and the community built for real fitness transformation.',
+  alternates: {
+    canonical: '/about',
+  },
+  openGraph: {
+    title: 'About Our Gym & Fitness Philosophy | Charan Fitness',
+    description:
+      'Discover the story, philosophy, and premium training facility behind Charan Fitness in Bengaluru.',
+    url: '/about',
+    images: [
+      {
+        url: 'https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1200&h=630&q=80',
+        width: 1200,
+        height: 630,
+        alt: 'Inside the Charan Fitness gym training floor',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'About Our Gym & Fitness Philosophy | Charan Fitness',
+    description:
+      'Discover the story, philosophy, and premium training facility behind Charan Fitness in Bengaluru.',
+    images: ['https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1200&h=630&q=80'],
+  },
 };
 
 const values = [

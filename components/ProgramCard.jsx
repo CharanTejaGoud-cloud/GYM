@@ -10,7 +10,7 @@ export default function ProgramCard({ program, showFeatures = false }) {
       <div className="relative aspect-[4/5] overflow-hidden">
         <Image
           src={program.image}
-          alt={program.title}
+          alt={`${program.title} training program at Charan Fitness`}
           fill
           className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

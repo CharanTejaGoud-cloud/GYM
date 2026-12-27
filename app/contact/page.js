@@ -7,9 +7,33 @@ import ContactForm from '@/components/ContactForm';
 import { brand } from '@/lib/data';
 
 export const metadata = {
-  title: 'Contact',
+  title: 'Contact Us & Gym Enquiries',
   description:
-    'Get in touch with Charan Fitness. Visit our gym in Bengaluru, call us, or send an enquiry to start your fitness journey today.',
+    'Contact Charan Fitness in Bengaluru for gym memberships, personal training, and fitness enquiries. Call, WhatsApp, or send us a message to get started.',
+  alternates: {
+    canonical: '/contact',
+  },
+  openGraph: {
+    title: 'Contact Us & Gym Enquiries | Charan Fitness',
+    description:
+      'Reach out to Charan Fitness for membership enquiries, personal training, or a gym visit in Bengaluru.',
+    url: '/contact',
+    images: [
+      {
+        url: 'https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=1200&h=630&q=80',
+        width: 1200,
+        height: 630,
+        alt: 'Functional training area at Charan Fitness gym',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Contact Us & Gym Enquiries | Charan Fitness',
+    description:
+      'Call, WhatsApp, or send an enquiry to Charan Fitness in Bengaluru.',
+    images: ['https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=1200&h=630&q=80'],
+  },
 };
 
 export default function ContactPage({ searchParams }) {
@@ -154,7 +178,7 @@ export default function ContactPage({ searchParams }) {
             width="100%"
             height="100%"
             style={{ border: 0, filter: 'grayscale(100%) invert(92%) contrast(83%)' }}
-            allowFullScreen=""
+            allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             className="absolute inset-0 h-full w-full"
